@@ -11,23 +11,23 @@ class Zydra < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Zydra-sh/zydra-client/releases/download/v0.1.0/zydra-client-aarch64-apple-darwin.tar.xz"
-      sha256 "f7cf4421af8f746b773fab8322cf912fa9f62b83eba2f7bff746cb5bac7995c1"
+      url "https://github.com/Zydra-sh/zydra-client/releases/download/v0.2.0/zydra-client-aarch64-apple-darwin.tar.xz"
+      sha256 "e7d0e113e76ba2d0a059946672a6abd67c656f987e0327cb5e0f2e194885c163"
     end
     on_intel do
-      url "https://github.com/Zydra-sh/zydra-client/releases/download/v0.1.0/zydra-client-x86_64-apple-darwin.tar.xz"
-      sha256 "8b45f358709a4004a93f6c167409d53e35828217c1a5bd39a02b46d145891336"
+      url "https://github.com/Zydra-sh/zydra-client/releases/download/v0.2.0/zydra-client-x86_64-apple-darwin.tar.xz"
+      sha256 "3c5fd3d0265870c9afceaa825ffeb644c0b3d41e714114b93633f2d2560271e2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Zydra-sh/zydra-client/releases/download/v0.1.0/zydra-client-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "0f5f3983a56bbac9125a9e96eca35c5af12b8bc357e6e8f66815057c70c39bad"
+      url "https://github.com/Zydra-sh/zydra-client/releases/download/v0.2.0/zydra-client-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "8017d6576879bda3d476c82f01306244e0dfed8b76da892eae8ab3a711c97799"
     end
     on_intel do
-      url "https://github.com/Zydra-sh/zydra-client/releases/download/v0.1.0/zydra-client-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "7a7a3e71b8207d50f7f79f4934e0010e294c407fcbceb4b422633ade20e107c1"
+      url "https://github.com/Zydra-sh/zydra-client/releases/download/v0.2.0/zydra-client-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "6f15cb152401b6d207bd44d41e46b9a680a8c3139a9e5bb82808031cca6cfae7"
     end
   end
 
